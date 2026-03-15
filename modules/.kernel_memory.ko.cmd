@@ -1,0 +1,1 @@
+cmd_/build/cse4202-studio12/modules/kernel_memory.ko := arm-linux-gnueabihf-ld -r -EL --build-id=sha1  -T scripts/module.lds -o /build/cse4202-studio12/modules/kernel_memory.ko /build/cse4202-studio12/modules/kernel_memory.o /build/cse4202-studio12/modules/kernel_memory.mod.o;  true
